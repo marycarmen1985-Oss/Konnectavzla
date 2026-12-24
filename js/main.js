@@ -1,4 +1,4 @@
-const APPS_SCRIPT_WEB_APP_URL = "PEGA_AQUI_TU_URL_DE_APPS_SCRIPT";
+const APPS_SCRIPT_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxIaWuWSVAdFynozwRWtRkCHFoJqJgJiH3g83KpQr0hqdugAh5c_jIyjnJc9vt3ktiK/exec";
 
 const modal = document.getElementById("diagnostic-modal");
 const openButtons = document.querySelectorAll("[data-open-diagnostic]");
